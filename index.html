@@ -202,6 +202,16 @@ section{scroll-margin-top:70px}
 @media (max-width:980px){.people{grid-template-columns:1fr 1fr}.story-intro{grid-template-columns:1fr}}
 @media (max-width:540px){.people{grid-template-columns:1fr}}
 
+/* dick */
+.dick .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,90px);align-items:center}
+.dick figure{margin:0}
+.dick img{width:100%;height:auto;aspect-ratio:10/11;object-fit:cover}
+.dick figcaption{margin-top:12px;font-size:.8rem;color:#b9b2a3}
+.dick blockquote{font-family:var(--serif);font-size:clamp(2.1rem,4.4vw,3.5rem);line-height:1.12;margin-top:18px}
+.dick blockquote em{color:var(--gold-soft)}
+.dick .lead+.lead{margin-top:16px}
+@media (max-width:860px){.dick .wrap{grid-template-columns:1fr}}
+
 /* jobs */
 .jobs .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
 .jobs .pic{aspect-ratio:4/5;overflow:hidden}
@@ -484,7 +494,21 @@ footer{background:var(--ink);color:#bdb7aa;padding:64px 0 40px}
   </div>
 </section>
 
-<section class="sec jobs" id="werken" style="padding-top:0">
+<section class="sec dark dick" id="dick">
+  <div class="wrap">
+    <figure class="rv"><img src="img/dick.jpg" width="1200" height="1320" alt="Dick Slingerland spreekt met een microfoon, Linda staat lachend naast hem" loading="lazy"><figcaption data-i18n="d_cap">Dick met Linda bij de opening van Hotel Amerika, 2019</figcaption></figure>
+    <div class="rv">
+      <p class="eyebrow" data-i18n="d_eyebrow">In herinnering aan Dick Slingerland</p>
+      <blockquote data-i18n="d_quote">“Geen hocus pocus, <em>maar focus.</em>”</blockquote>
+      <hr class="rule">
+      <p class="lead" data-i18n="d_p1">Dat zei Dick altijd. Hij was onze inspirator en de man die in ons geloofde. Uiteindelijk werd hij ook onze investeerder.</p>
+      <p class="lead" data-i18n="d_p2">Dick is ons helaas ontvallen. Zijn visie en wijsheid nemen wij mee in alles wat we nu doen.</p>
+      <p class="lead" data-i18n="d_p3">Zijn dochter Anna-Sophie en schoonzoon Floris staan achter ons. Zo bouwt Dick nog altijd een beetje mee.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec jobs" id="werken">
   <div class="wrap">
     <div class="pic rv"><img src="img/team.jpg" alt="" loading="lazy"></div>
     <div class="rv">
@@ -607,6 +631,7 @@ const T={
   o1:"Vergaderingen en congressen",o2:"Personeelsfeesten en jubilea",o3:"Groepsovernachtingen in 5 hotels",o4:"Events op maat, over de zaken heen",p_cta:"Plan je event",
   s_eyebrow:"Ons verhaal",s_title:"Een familiebedrijf, <em>gebouwd met eigen handen</em>",
   s_lead:"Zo zijn we begonnen: Andreas en Linda, samen met Linda's ouders Piet en Helma. Ieder bracht mee waar hij of zij goed in is. Wat begon als één zaak, groeide uit tot vijf. De rolverdeling is gebleven.",
+  d_eyebrow:"In herinnering aan Dick Slingerland",d_quote:"“Geen hocus pocus, <em>maar focus.</em>”",d_p1:"Dat zei Dick altijd. Hij was onze inspirator en de man die in ons geloofde. Uiteindelijk werd hij ook onze investeerder.",d_p2:"Dick is ons helaas ontvallen. Zijn visie en wijsheid nemen wij mee in alles wat we nu doen.",d_p3:"Zijn dochter Anna-Sophie en schoonzoon Floris staan achter ons. Zo bouwt Dick nog altijd een beetje mee.",d_cap:"Dick met Linda bij de opening van Hotel Amerika, 2019",
   j_eyebrow:"Werken bij",j_title:"Wij investeren <em>in jou</em>",
   j_lead:"Bij ons krijg je ruimte om te groeien, in één zaak of over de zaken heen. Van bediening tot keuken, van receptie tot events: 225 collega's op vijf locaties, en één familie die achter je staat.",
   j_cta:"Solliciteer direct bij de zaak van je keuze",f_eyebrow:"Volg de zaken",tz_eyebrow:"Binnenkort in onze zaken",tz_title:"Kom <em>erbij</em>",tz_all:"Hele agenda",c_eyebrow:"Vakmanschap",c_title:"Gemaakt met <em>aandacht</em>",c_lead:"Van de pass tot de tap, van de grill tot het uitserveren aan tafel. Achter elk moment staat iemand die zijn vak verstaat. Daar investeren wij in.",meet_cap:"Belvédère · vergaderzaal",f_title:"Elke dag <em>nieuwe momenten</em>",follow_ig:"Volg op Instagram",follow_site:"Naar de website",rooms:"kamers"},
@@ -631,6 +656,7 @@ const T={
   o1:"Meetings and conferences",o2:"Staff parties and anniversaries",o3:"Group stays in 5 hotels",o4:"Tailor-made events across our venues",p_cta:"Plan your event",
   s_eyebrow:"Our story",s_title:"A family business, <em>built by hand</em>",
   s_lead:"This is how we started: Andreas and Linda, together with Linda's parents Piet and Helma. Each brought what they do best. What began as one venue grew into five. The roles stayed the same.",
+  d_eyebrow:"In memory of Dick Slingerland",d_quote:"“No hocus pocus, <em>just focus.</em>”",d_p1:"That is what Dick always said. He was our inspiration and the man who believed in us. In the end he became our investor too.",d_p2:"Sadly, Dick is no longer with us. We carry his vision and wisdom into everything we do today.",d_p3:"His daughter Anna-Sophie and son-in-law Floris stand behind us. In that way, Dick is still building with us.",d_cap:"Dick with Linda at the opening of Hotel Amerika, 2019",
   j_eyebrow:"Careers",j_title:"We invest <em>in you</em>",
   j_lead:"With us you get room to grow, within one venue or across them. From the floor to the kitchen, from reception to events: 225 colleagues in five locations, and one family behind you.",
   j_cta:"Apply directly to the venue of your choice",f_eyebrow:"Follow our venues",tz_eyebrow:"Coming up in our venues",tz_title:"Join <em>us</em>",tz_all:"Full calendar",c_eyebrow:"Craftsmanship",c_title:"Made with <em>care</em>",c_lead:"From the pass to the tap, from the grill to serving at the table. Behind every moment is someone who knows their craft. That is what we invest in.",meet_cap:"Belvédère · meeting room",f_title:"New moments <em>every day</em>",follow_ig:"Follow on Instagram",follow_site:"Visit website",rooms:"rooms"}
